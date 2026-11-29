@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1175.5477083333333 1533.9" width="1175.5477083333333" height="1533.9" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="Pipeline" data-label="主计算管道">
+  <rect x="302.6286499999999" y="192.1" width="381.659675" height="283.90000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="302.6286499999999" y="192.1" width="381.659675" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="314.6286499999999" y="206.1" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">主计算管道</text>
+</g>
+<g class="subgraph" data-id="Outputs" data-label="输出数据集 output/">
+  <rect x="133.37970833333327" y="618.6" width="452.15599999999995" height="454.00000000000006" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="133.37970833333327" y="618.6" width="452.15599999999995" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="145.37970833333327" y="632.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">输出数据集 output/</text>
+</g>
+<g class="subgraph" data-id="Tools" data-label="工具层 tools/">
+  <rect x="40" y="1200.9" width="527.6087499999999" height="267" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="1200.9" width="527.6087499999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="1214.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">工具层 tools/</text>
+</g>
+<g class="subgraph" data-id="Legacy" data-label="早期测试产物 test_results/">
+  <rect x="613.5357083333332" y="982.8000000000001" width="452.15599999999995" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="613.5357083333332" y="982.8000000000001" width="452.15599999999995" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="625.5357083333332" y="996.8000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">早期测试产物 test_results/</text>
+</g>
+<polyline class="edge" data-from="MPH" data-to="INSPECT" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="loads (LiveLink)" points="398.2630333333333,93.80000000000001 398.2630333333333,174.1 122.37970833333327,174.1 122.37970833333327,1182.9 158.485,1182.9 158.485,1244.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MPH" data-to="RUN" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="loads (LiveLink 2036/2037)" points="472.7613666666666,93.80000000000001 472.7613666666666,105.80000000000001 653.6773499999999,105.80000000000001 653.6773499999999,370.20000000000005 611.6735749999998,370.20000000000005 611.6735749999998,406.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EXTRACT" data-to="PART1" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="25点分支 + is_valid
+Worker1" points="418.10424999999987,289.9 418.10424999999987,301.9 374.8664499999999,301.9 374.86644999999976,518 452.8302916666664,518 452.8302916666664,600.6 472.6082083333331,600.6 472.60820833333327,662.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EXTRACT" data-to="PART2" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="25点分支 + is_valid
+Worker2" points="368.3664499999999,289.9 368.3664499999999,301.9 343.4975499999999,301.9 343.4975499999997,518 266.9209166666666,518 266.9209166666666,600.6 248.53020833333312,600.6 248.53020833333323,662.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MERGED" data-to="VERIFY" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="verifies" points="360.5692083333332,1068.6000000000004 360.5692083333331,1182.9 361.2453333333332,1182.9 361.24533333333324,1244.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TEST_DATA" data-to="VERIFY" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="fallback verifies" points="969.8072083333332,1068.6000000000001 969.807208333333,1182.9 433.52066666666644,1182.9 433.52066666666667,1244.9" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="VERIFY" data-to="PNG_TEST" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="fallback outputs" points="361.2453333333333,1298.7 361.2453333333333,1310.7 342.30774999999994,1310.7 342.3077499999999,1485.9 1075.6917083333333,1485.9 1075.6917083333333,964.8000000000002 745.7292083333332,964.8000000000002 745.7292083333332,1014.8000000000002" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RUN" data-to="EXTRACT" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="散乱模态 neigs=12" points="555.0588249999998,406.20000000000005 555.0588249999998,370.20000000000005 594.1364499999999,370.20000000000005 594.1364499999999,301.9 517.5798499999999,301.9 517.5798499999999,289.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EXTRACT" data-to="RUN" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="is_valid=false 回退 neigs=20" points="467.84204999999986,289.9 467.84204999999986,301.9 459.3664499999999,301.9 459.3664499999999,370.20000000000005 498.4440749999999,370.20000000000005 498.4440749999999,406.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PART1" data-to="MERGE" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="loads" points="472.60820833333327,716.4000000000001 472.6082083333332,796.7 389.2968749999999,796.7 389.2968749999999,832.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PART2" data-to="MERGE" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="loads" points="248.53020833333323,716.4000000000001 248.53020833333323,796.7 331.84154166666656,796.7 331.84154166666656,832.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MERGE" data-to="MERGED" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="outputs" points="360.5692083333332,886.5 360.5692083333332,1014.8000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="VERIFY" data-to="PNG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="outputs" points="433.5206666666666,1298.7 433.5206666666666,1310.7 452.4582499999999,1310.7 452.45824999999996,1415" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="MPH" data-to="INSPECT" data-label="loads (LiveLink)">
+  <rect x="74.87970833333327" y="539.3000000000001" width="94.27600000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="122.01770833333327" y="554.45" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">loads (LiveLink)</text>
+</g>
+<g class="edge-label" data-from="MPH" data-to="RUN" data-label="loads (LiveLink 2036/2037)">
+  <rect x="580.1773499999999" y="112.80000000000001" width="146.54800000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="653.4513499999999" y="127.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">loads (LiveLink 2036/2037)</text>
+</g>
+<g class="edge-label" data-from="EXTRACT" data-to="PART1" data-label="25点分支 + is_valid
+Worker1">
+  <rect x="396.83029166666654" y="525" width="111.50200000000004" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="452.5812916666666" y="547.3" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="452.5812916666666" dy="-3.3000000000000007">25点分支 + is_valid</tspan><tspan x="452.5812916666666" dy="14.3">Worker1</tspan></text>
+</g>
+<g class="edge-label" data-from="EXTRACT" data-to="PART2" data-label="25点分支 + is_valid
+Worker2">
+  <rect x="210.9209166666667" y="525" width="111.50200000000004" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="266.67191666666673" y="547.3" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="266.67191666666673" dy="-3.3000000000000007">25点分支 + is_valid</tspan><tspan x="266.67191666666673" dy="14.3">Worker2</tspan></text>
+</g>
+<g class="edge-label" data-from="MERGED" data-to="VERIFY" data-label="verifies">
+  <rect x="333.5692083333332" y="1121.6000000000001" width="53.29" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="360.2142083333332" y="1136.7500000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">verifies</text>
+</g>
+<g class="edge-label" data-from="TEST_DATA" data-to="VERIFY" data-label="fallback verifies">
+  <rect x="923.8072083333333" y="1145.6000000000001" width="91.90000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="969.7572083333333" y="1160.7500000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">fallback verifies</text>
+</g>
+<g class="edge-label" data-from="VERIFY" data-to="PNG_TEST" data-label="fallback outputs">
+  <rect x="1030.1917083333333" y="1448.6000000000001" width="90.71200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1075.5477083333333" y="1463.7500000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">fallback outputs</text>
+</g>
+<g class="edge-label" data-from="RUN" data-to="EXTRACT" data-label="散乱模态 neigs=12">
+  <rect x="540.1364499999999" y="332.90000000000003" width="107.34400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="593.8084499999999" y="348.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">散乱模态 neigs=12</text>
+</g>
+<g class="edge-label" data-from="EXTRACT" data-to="RUN" data-label="is_valid=false 回退 neigs=20">
+  <rect x="381.8664499999999" y="332.90000000000003" width="154.27" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="459.00144999999986" y="348.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">is_valid=false 回退 neigs=20</text>
+</g>
+<g class="edge-label" data-from="PART1" data-to="MERGE" data-label="loads">
+  <rect x="450.6082083333332" y="759.4000000000001" width="43.786" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="472.50120833333324" y="774.5500000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">loads</text>
+</g>
+<g class="edge-label" data-from="PART2" data-to="MERGE" data-label="loads">
+  <rect x="226.53020833333326" y="759.4000000000001" width="43.786" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="248.42320833333326" y="774.5500000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">loads</text>
+</g>
+<g class="edge-label" data-from="MERGE" data-to="MERGED" data-label="outputs">
+  <rect x="334.0692083333332" y="929.5000000000001" width="52.102000000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="360.1202083333332" y="944.6500000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">outputs</text>
+</g>
+<g class="edge-label" data-from="VERIFY" data-to="PNG" data-label="outputs">
+  <rect x="425.9582499999999" y="1341.7" width="52.102000000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="452.0092499999999" y="1356.8500000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">outputs</text>
+</g>
+<g class="node" data-id="MPH" data-label="2Dband.mph
+COMSOL 6.4 声子晶体板模型" data-shape="rectangle">
+  <rect x="323.76469999999995" y="40" width="223.49499999999998" height="53.800000000000004" rx="0" ry="0" fill="#E8853D" stroke="#b35e1f" stroke-width="0.75" />
+  <text x="435.51219999999995" y="66.9" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="435.51219999999995" dy="-3.9000000000000012">2Dband.mph</tspan><tspan x="435.51219999999995" dy="16.900000000000002">COMSOL 6.4 声子晶体板模型</tspan></text>
+</g>
+<g class="node" data-id="RUN" data-label="run_batch_gen.m
+双 Worker 并行 LHS 仿真求解" data-shape="rectangle">
+  <rect x="441.82932499999987" y="406.20000000000005" width="226.459" height="53.800000000000004" rx="0" ry="0" fill="#4A90D9" stroke="#2c6fad" stroke-width="0.75" />
+  <text x="555.0588249999998" y="433.1" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="555.0588249999998" dy="-3.9000000000000012">run_batch_gen.m</tspan><tspan x="555.0588249999998" dy="16.900000000000002">双 Worker 并行 LHS 仿真求解</tspan></text>
+</g>
+<g class="node" data-id="EXTRACT" data-label="src/extract_branch.m
+ratio&gt;0.65 筛选 + 25点边界态追踪" data-shape="rectangle">
+  <rect x="318.6286499999999" y="236.1" width="248.689" height="53.800000000000004" rx="0" ry="0" fill="#7B5EA7" stroke="#5a3f80" stroke-width="0.75" />
+  <text x="442.97314999999986" y="263" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="442.97314999999986" dy="-3.9000000000000012">src/extract_branch.m</tspan><tspan x="442.97314999999986" dy="16.900000000000002">ratio&gt;0.65 筛选 + 25点边界态追踪</tspan></text>
+</g>
+<g class="node" data-id="PART1" data-label="dataset_2D_part1.mat/.csv
+Worker1: 样本 1..1500" data-shape="rectangle">
+  <rect x="375.68070833333326" y="662.6" width="193.855" height="53.800000000000004" rx="0" ry="0" fill="#4CAF50" stroke="#357a38" stroke-width="0.75" />
+  <text x="472.60820833333327" y="689.5" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="472.60820833333327" dy="-3.9000000000000012">dataset_2D_part1.mat/.csv</tspan><tspan x="472.60820833333327" dy="16.900000000000002">Worker1: 样本 1..1500</tspan></text>
+</g>
+<g class="node" data-id="PART2" data-label="dataset_2D_part2.mat/.csv
+Worker2: 样本 1501..3000" data-shape="rectangle">
+  <rect x="149.37970833333327" y="662.6" width="198.30099999999996" height="53.800000000000004" rx="0" ry="0" fill="#4CAF50" stroke="#357a38" stroke-width="0.75" />
+  <text x="248.53020833333323" y="689.5" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="248.53020833333323" dy="-3.9000000000000012">dataset_2D_part2.mat/.csv</tspan><tspan x="248.53020833333323" dy="16.900000000000002">Worker2: 样本 1501..3000</tspan></text>
+</g>
+<g class="node" data-id="MERGE" data-label="merge_dataset.m
+分片合并 + 全局排序" data-shape="rectangle">
+  <rect x="274.38620833333323" y="832.7" width="172.36599999999999" height="53.800000000000004" rx="0" ry="0" fill="#4A90D9" stroke="#2c6fad" stroke-width="0.75" />
+  <text x="360.5692083333332" y="859.6" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="360.5692083333332" dy="-3.9000000000000012">merge_dataset.m</tspan><tspan x="360.5692083333332" dy="16.900000000000002">分片合并 + 全局排序</tspan></text>
+</g>
+<g class="node" data-id="MERGED" data-label="dataset_2D.mat/.csv
+3000样本总表（待生成）" data-shape="rectangle">
+  <rect x="258.08420833333327" y="1014.8000000000002" width="204.96999999999997" height="53.800000000000004" rx="0" ry="0" fill="#4CAF50" stroke="#357a38" stroke-width="0.75" />
+  <text x="360.5692083333332" y="1041.7000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="360.5692083333332" dy="-3.9000000000000012">dataset_2D.mat/.csv</tspan><tspan x="360.5692083333332" dy="16.900000000000002">3000样本总表（待生成）</tspan></text>
+</g>
+<g class="node" data-id="INSPECT" data-label="tools/inspect_model.m
+模型标签与特征频率探针" data-shape="rectangle">
+  <rect x="56" y="1244.9" width="204.96999999999997" height="53.800000000000004" rx="0" ry="0" fill="#2AACB8" stroke="#1d7c86" stroke-width="0.75" />
+  <text x="158.48499999999999" y="1271.8000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="158.48499999999999" dy="-3.9000000000000012">tools/inspect_model.m</tspan><tspan x="158.48499999999999" dy="16.900000000000002">模型标签与特征频率探针</tspan></text>
+</g>
+<g class="node" data-id="VERIFY" data-label="tools/verify_dataset.m
+有效率统计 + 色散曲线预览" data-shape="rectangle">
+  <rect x="288.96999999999997" y="1244.9" width="216.826" height="53.800000000000004" rx="0" ry="0" fill="#2AACB8" stroke="#1d7c86" stroke-width="0.75" />
+  <text x="397.383" y="1271.8000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="397.383" dy="-3.9000000000000012">tools/verify_dataset.m</tspan><tspan x="397.383" dy="16.900000000000002">有效率统计 + 色散曲线预览</tspan></text>
+</g>
+<g class="node" data-id="PNG" data-label="output/preview_bands.png" data-shape="rectangle">
+  <rect x="353.30774999999994" y="1415" width="198.301" height="36.900000000000006" rx="0" ry="0" fill="#4CAF50" stroke="#357a38" stroke-width="0.75" />
+  <text x="452.4582499999999" y="1433.45" text-anchor="middle" font-size="13" font-weight="500" fill="#fff" dy="4.55">output/preview_bands.png</text>
+</g>
+<g class="node" data-id="TEST_DATA" data-label="dataset_2D.mat/.csv
+10样本测试集" data-shape="rectangle">
+  <rect x="889.9227083333332" y="1014.8000000000002" width="159.769" height="53.800000000000004" rx="0" ry="0" fill="#9E9E9E" stroke="#6b6b6b" stroke-width="0.75" />
+  <text x="969.8072083333332" y="1041.7000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#fff"><tspan x="969.8072083333332" dy="-3.9000000000000012">dataset_2D.mat/.csv</tspan><tspan x="969.8072083333332" dy="16.900000000000002">10样本测试集</tspan></text>
+</g>
+<g class="node" data-id="PNG_TEST" data-label="test_results/preview_bands.png" data-shape="rectangle">
+  <rect x="629.5357083333332" y="1014.8000000000002" width="232.38699999999994" height="36.900000000000006" rx="0" ry="0" fill="#9E9E9E" stroke="#6b6b6b" stroke-width="0.75" />
+  <text x="745.7292083333332" y="1033.2500000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#fff" dy="4.55">test_results/preview_bands.png</text>
+</g>
+</svg>
